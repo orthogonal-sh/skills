@@ -1,5 +1,5 @@
 ---
-name: image-analyzer
+name: orthogonal-image-analyzer
 description: Analyze images with AI - extract text, describe content, detect objects
 ---
 

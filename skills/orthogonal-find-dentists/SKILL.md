@@ -1,5 +1,5 @@
 ---
-name: find-dentists
+name: orthogonal-find-dentists
 description: Build a sales prospect list of dental practices in a city — finds practices, decision makers, contact info, and buying signals. Use when asked to find dentists for outreach, prospect dental practices, build a lead list of dentists, or generate dental practice leads in a specific area.
 ---
 

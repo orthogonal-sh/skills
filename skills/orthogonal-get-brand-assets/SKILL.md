@@ -1,5 +1,5 @@
 ---
-name: get-brand-assets
+name: orthogonal-get-brand-assets
 description: Get company logos, brand colors, fonts, and style guides
 ---
 

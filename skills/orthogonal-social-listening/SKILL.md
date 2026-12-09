@@ -1,5 +1,5 @@
 ---
-name: social-listening
+name: orthogonal-social-listening
 description: Monitor brand mentions, competitor activity, and industry conversations across social media and the web
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: hunter
+name: orthogonal-hunter
 description: Email finder and verifier - find emails, verify deliverability, discover companies
 ---
 

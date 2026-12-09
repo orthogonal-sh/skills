@@ -1,5 +1,5 @@
 ---
-name: textbelt
+name: orthogonal-textbelt
 description: Send SMS messages programmatically - simple HTTP API for text messaging
 ---
 

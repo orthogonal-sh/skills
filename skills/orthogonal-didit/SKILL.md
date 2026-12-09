@@ -1,5 +1,5 @@
 ---
-name: didit
+name: orthogonal-didit
 description: Identity verification via phone/email OTP and AML screening using Didit API
 ---
 

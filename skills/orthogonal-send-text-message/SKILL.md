@@ -1,5 +1,5 @@
 ---
-name: send-text-message
+name: orthogonal-send-text-message
 description: Send SMS text messages to phone numbers. Use when the user asks to send a text, send an SMS, text someone, message a phone number, or send a notification via text message.
 ---
 

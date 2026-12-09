@@ -1,5 +1,5 @@
 ---
-name: logo
+name: orthogonal-logo
 description: Logo.dev - search for company domains by brand name
 ---
 

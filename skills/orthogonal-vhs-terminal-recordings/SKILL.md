@@ -1,5 +1,5 @@
 ---
-name: vhs-terminal-recordings
+name: orthogonal-vhs-terminal-recordings
 description: Create polished terminal GIF recordings using VHS (Video Hardware Software) by Charmbracelet. Use when asked to create terminal demos, CLI gifs, command-line recordings, or animated terminal screenshots for documentation, READMEs, or marketing.
 ---
 

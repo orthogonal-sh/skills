@@ -1,5 +1,5 @@
 ---
-name: uptime-monitor
+name: orthogonal-uptime-monitor
 description: Monitor website uptime - check availability, response times, and status
 ---
 

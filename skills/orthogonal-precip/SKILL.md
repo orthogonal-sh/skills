@@ -1,5 +1,5 @@
 ---
-name: precip
+name: orthogonal-precip
 description: Hyperlocal weather data - precipitation, temperature, wind, soil moisture and more
 ---
 

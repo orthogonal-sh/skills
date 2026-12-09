@@ -1,5 +1,5 @@
 ---
-name: tavus
+name: orthogonal-tavus
 description: AI video conversations - create real-time video calls with AI personas
 ---
 

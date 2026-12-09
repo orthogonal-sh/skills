@@ -1,5 +1,5 @@
 ---
-name: fiber
+name: orthogonal-fiber
 description: People, company, investor, and job search with LinkedIn data enrichment
 ---
 

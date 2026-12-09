@@ -1,5 +1,5 @@
 ---
-name: andi
+name: orthogonal-andi
 description: Fast, high-quality web search with intelligent ranking and instant answers
 ---
 

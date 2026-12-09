@@ -1,5 +1,5 @@
 ---
-name: person-lookup
+name: orthogonal-person-lookup
 description: Look up information about a person - work history, social profiles, contact info
 ---
 

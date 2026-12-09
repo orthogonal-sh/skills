@@ -1,5 +1,5 @@
 ---
-name: olostep
+name: orthogonal-olostep
 description: Web scraping, crawling, and AI-powered answer extraction at scale
 ---
 

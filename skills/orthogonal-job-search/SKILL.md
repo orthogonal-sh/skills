@@ -1,5 +1,5 @@
 ---
-name: job-search
+name: orthogonal-job-search
 description: Search for jobs matching your skills, experience, and preferences
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: amazon-search
+name: orthogonal-amazon-search
 description: Search Amazon products - find items, compare prices, read reviews
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: riveter
+name: orthogonal-riveter
 description: Web scraping with structured data extraction - define your output schema
 ---
 

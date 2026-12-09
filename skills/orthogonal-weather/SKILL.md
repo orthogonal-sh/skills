@@ -1,5 +1,5 @@
 ---
-name: weather
+name: orthogonal-weather
 description: Get current weather and forecasts using free APIs (no API key required). Use when asked about weather, temperature, forecasts, or climate conditions for any location.
 ---
 

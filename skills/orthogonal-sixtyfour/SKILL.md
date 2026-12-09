@@ -1,5 +1,5 @@
 ---
-name: sixtyfour
+name: orthogonal-sixtyfour
 description: AI-powered lead enrichment - find emails, phones, and enrich company/lead data
 ---
 

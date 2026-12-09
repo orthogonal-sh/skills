@@ -1,5 +1,5 @@
 ---
-name: website-screenshot
+name: orthogonal-website-screenshot
 description: Take screenshots of websites and web pages
 ---
 

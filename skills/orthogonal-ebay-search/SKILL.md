@@ -1,5 +1,5 @@
 ---
-name: ebay-search
+name: orthogonal-ebay-search
 description: Search eBay listings - find items, auctions, deals, and compare prices
 ---
 

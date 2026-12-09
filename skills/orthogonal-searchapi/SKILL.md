@@ -1,5 +1,5 @@
 ---
-name: searchapi
+name: orthogonal-searchapi
 description: Multi-platform search - YouTube, Amazon, eBay, Walmart, TikTok, Instagram, and more
 ---
 

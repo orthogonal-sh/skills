@@ -1,5 +1,5 @@
 ---
-name: scrapegraph
+name: orthogonal-scrapegraph
 description: AI-powered web scraping - extract data using natural language prompts
 ---
 

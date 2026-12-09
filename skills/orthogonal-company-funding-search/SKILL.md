@@ -1,5 +1,5 @@
 ---
-name: company-funding-search
+name: orthogonal-company-funding-search
 description: Find company funding history, investors, and investment details
 ---
 

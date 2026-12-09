@@ -1,5 +1,5 @@
 ---
-name: twitter-profile-lookup
+name: orthogonal-twitter-profile-lookup
 description: Look up Twitter/X profiles - get bio, followers, tweets, and engagement
 ---
 

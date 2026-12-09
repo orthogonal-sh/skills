@@ -1,5 +1,5 @@
 ---
-name: api-tester
+name: orthogonal-api-tester
 description: Test and document API endpoints - validate responses, check status, generate examples
 ---
 

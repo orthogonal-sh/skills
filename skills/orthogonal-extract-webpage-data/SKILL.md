@@ -1,5 +1,5 @@
 ---
-name: extract-webpage-data
+name: orthogonal-extract-webpage-data
 description: Extract structured data from web pages using AI
 ---
 

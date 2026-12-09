@@ -1,5 +1,5 @@
 ---
-name: fundable
+name: orthogonal-fundable
 description: Venture capital data — companies, investors, deals, funding rounds. Search and filter companies by industry, location, funding stage, and deal size. Look up investors, their portfolios, and deal history. AI-powered semantic company search.
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: parallel
+name: orthogonal-parallel
 description: Web research API with OpenAI-compatible chat completions and async tasks
 ---
 

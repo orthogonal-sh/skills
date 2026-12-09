@@ -1,5 +1,5 @@
 ---
-name: nyne
+name: orthogonal-nyne
 description: Intelligence and enrichment - person and company data, social profiles, events, and funding
 ---
 

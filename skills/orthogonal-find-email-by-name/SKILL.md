@@ -1,5 +1,5 @@
 ---
-name: find-email-by-name
+name: orthogonal-find-email-by-name
 description: Find someone's email address given their name and company
 ---
 
