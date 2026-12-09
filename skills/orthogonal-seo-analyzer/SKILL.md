@@ -1,5 +1,5 @@
 ---
-name: seo-analyzer
+name: orthogonal-seo-analyzer
 description: Analyze website SEO - keywords, content, competitors, and improvement opportunities
 ---
 

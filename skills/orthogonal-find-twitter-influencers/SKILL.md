@@ -1,5 +1,5 @@
 ---
-name: find-twitter-influencers
+name: orthogonal-find-twitter-influencers
 description: Find Twitter/X influencers to promote a product or brand. Use when asked to find influencers, discover Twitter accounts for partnerships, identify creators in a niche, or build an influencer outreach list.
 ---
 

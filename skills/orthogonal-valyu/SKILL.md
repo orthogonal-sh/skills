@@ -1,5 +1,5 @@
 ---
-name: valyu
+name: orthogonal-valyu
 description: Web search, AI answers, content extraction, and async deep research
 ---
 

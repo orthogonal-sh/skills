@@ -1,5 +1,5 @@
 ---
-name: find-skill
+name: orthogonal-find-skill
 description: Find and install skills from the Orthogonal skill library. Use when you need capabilities you don't have, want to discover available skills, or need to add new tools to your agent.
 ---
 

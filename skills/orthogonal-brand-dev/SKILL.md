@@ -1,5 +1,5 @@
 ---
-name: brand-dev
+name: orthogonal-brand-dev
 description: Brand intelligence - logos, colors, fonts, styleguides, and company data from any domain
 ---
 

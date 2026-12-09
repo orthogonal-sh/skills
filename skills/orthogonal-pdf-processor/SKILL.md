@@ -1,5 +1,5 @@
 ---
-name: pdf-processor
+name: orthogonal-pdf-processor
 description: Process PDFs - extract text, tables, and structured data from documents
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: market-research
+name: orthogonal-market-research
 description: Research market trends, size, competitors, and growth opportunities
 ---
 

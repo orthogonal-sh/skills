@@ -1,5 +1,5 @@
 ---
-name: lead-enrichment
+name: orthogonal-lead-enrichment
 description: Enrich leads with email, phone, company data using multiple data sources
 ---
 

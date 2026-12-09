@@ -1,5 +1,5 @@
 ---
-name: prediction-market-odds
+name: orthogonal-prediction-market-odds
 description: Get prediction market odds and prices from Polymarket and Kalshi
 ---
 

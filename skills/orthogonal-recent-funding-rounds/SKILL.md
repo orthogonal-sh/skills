@@ -1,5 +1,5 @@
 ---
-name: recent-funding-rounds
+name: orthogonal-recent-funding-rounds
 description: Find companies that raised funding recently (last week, last month, etc.) — search recent deals by date range, round type, size, industry, and location. Use when asked about recent funding rounds, new raises, latest deals, or weekly/monthly deal flow.
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: exa
+name: orthogonal-exa
 description: Neural web search - find similar content, extract pages, and run deep research
 ---
 

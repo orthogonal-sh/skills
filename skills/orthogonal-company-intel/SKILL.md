@@ -1,5 +1,5 @@
 ---
-name: company-intel
+name: orthogonal-company-intel
 description: Full company intelligence report - overview, team, funding, products, news
 ---
 

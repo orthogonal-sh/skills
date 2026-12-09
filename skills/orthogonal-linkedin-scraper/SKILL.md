@@ -1,5 +1,5 @@
 ---
-name: linkedin-scraper
+name: orthogonal-linkedin-scraper
 description: Get LinkedIn profiles, company pages, and posts
 ---
 

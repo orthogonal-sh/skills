@@ -1,5 +1,5 @@
 ---
-name: tiktok-search
+name: orthogonal-tiktok-search
 description: Search TikTok - find profiles, videos, hashtags, and trending content
 ---
 

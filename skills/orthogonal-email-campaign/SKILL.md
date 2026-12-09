@@ -1,5 +1,5 @@
 ---
-name: email-campaign
+name: orthogonal-email-campaign
 description: Build email campaigns - find emails, verify them, and prepare outreach
 ---
 

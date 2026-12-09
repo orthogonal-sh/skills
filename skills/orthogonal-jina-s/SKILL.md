@@ -1,5 +1,5 @@
 ---
-name: jina-s
+name: orthogonal-jina-s
 description: Jina Search - fast web search returning SERP results
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: dome
+name: orthogonal-dome
 description: Prediction markets data - Polymarket, Kalshi markets, prices, positions, and trades
 ---
 

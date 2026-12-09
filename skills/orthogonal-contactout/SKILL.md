@@ -1,5 +1,5 @@
 ---
-name: contactout
+name: orthogonal-contactout
 description: Find emails, phone numbers, and enrich profiles using ContactOut. LinkedIn enrichment, people search, company enrichment, and batch operations.
 ---
 

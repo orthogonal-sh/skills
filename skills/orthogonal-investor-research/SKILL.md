@@ -1,5 +1,5 @@
 ---
-name: investor-research
+name: orthogonal-investor-research
 description: Research VCs, angels, and investors - portfolio, thesis, contact info
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: scrapecreators
+name: orthogonal-scrapecreators
 description: Social media scraping - Instagram, TikTok, LinkedIn, and X/Twitter profiles, posts, and content
 ---
 

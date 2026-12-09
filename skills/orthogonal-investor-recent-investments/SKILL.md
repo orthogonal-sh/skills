@@ -1,5 +1,5 @@
 ---
-name: investor-recent-investments
+name: orthogonal-investor-recent-investments
 description: Find an investment firm's most recent investments — look up a VC firm by domain/name and get the companies they recently invested in with full company details. Use when asked about a firm's recent deals, portfolio activity, latest investments, or "what has [firm] invested in recently?"
 ---
 

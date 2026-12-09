@@ -1,5 +1,5 @@
 ---
-name: sales-prospecting
+name: orthogonal-sales-prospecting
 description: Build targeted prospect lists with verified contact information
 ---
 

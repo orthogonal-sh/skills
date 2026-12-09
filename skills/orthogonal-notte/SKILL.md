@@ -1,5 +1,5 @@
 ---
-name: notte
+name: orthogonal-notte
 description: Browser automation - control browser sessions, scrape pages, and run AI agents
 ---
 

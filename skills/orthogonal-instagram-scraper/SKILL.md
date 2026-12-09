@@ -1,5 +1,5 @@
 ---
-name: instagram-scraper
+name: orthogonal-instagram-scraper
 description: Get Instagram profiles, posts, and reels
 ---
 

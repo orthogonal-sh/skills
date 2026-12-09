@@ -1,5 +1,5 @@
 ---
-name: linkup
+name: orthogonal-linkup
 description: Web search and content fetching - search the web or extract content from URLs
 ---
 

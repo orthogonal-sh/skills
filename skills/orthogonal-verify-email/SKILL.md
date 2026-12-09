@@ -1,5 +1,5 @@
 ---
-name: verify-email
+name: orthogonal-verify-email
 description: Verify if an email address is valid and deliverable
 ---
 

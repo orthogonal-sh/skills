@@ -1,5 +1,5 @@
 ---
-name: screenshot-website
+name: orthogonal-screenshot-website
 description: Take screenshots of any website using Notte browser automation. Use when asked to screenshot, capture, or snap a webpage.
 ---
 

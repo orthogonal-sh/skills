@@ -1,5 +1,5 @@
 ---
-name: tavily
+name: orthogonal-tavily
 description: AI-powered web search, crawling, extraction, and deep research
 ---
 

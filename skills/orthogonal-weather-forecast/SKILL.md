@@ -1,5 +1,5 @@
 ---
-name: weather-forecast
+name: orthogonal-weather-forecast
 description: Get weather forecasts - temperature, precipitation, wind, and conditions
 ---
 

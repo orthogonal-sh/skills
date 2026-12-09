@@ -1,5 +1,5 @@
 ---
-name: competitor-research
+name: orthogonal-competitor-research
 description: Research competitors - products, pricing, team, funding, and strategy
 ---
 

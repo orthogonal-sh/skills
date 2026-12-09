@@ -1,5 +1,5 @@
 ---
-name: perplexity
+name: orthogonal-perplexity
 description: Perplexity AI search and chat completions with real-time web data
 ---
 
